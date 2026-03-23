@@ -1,4 +1,4 @@
-![Theosis](https://res.cloudinary.com/dhgdy73up/image/upload/v1763705163/LOGO_gzhxwx.png)
+![alt](https://res.cloudinary.com/dhgdy73up/image/upload/v1774237698/theosis_animated_clean_g9ww3w.gif)
 
 # Theosis Wiki (v0.8.0)
 
