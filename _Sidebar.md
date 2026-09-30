@@ -1,0 +1,33 @@
+# Theosis
+
+- [[Home|Home]]
+- [[Installation|Installation]]
+- [[Getting Started|Getting-Started]]
+- [[Systems|Systems]]
+- [[Configuration|Configuration]]
+- [[Crafting and Stations|Crafting-and-Stations]]
+- [[Loot and Rarities|Loot-and-Rarities]]
+- [[Perks|Perks]]
+- [[Gems|Gems]]
+- [[Tiers|Tiers]]
+- [[Structures|Structures]]
+- [[Bosses and Variants|Bosses-and-Variants]]
+- [[Resource Pack|Resource-Pack]]
+- [[Languages|Languages]]
+- [[Commands|Commands]]
+- [[HUb|HUb]]
+- [[FAQ|FAQ]]
+- [[Configuration Notes|Configuration-Notes]]
+
+## Complete configuration
+
+- [[Config-Main]]
+- [[Config-Rarities]]
+- [[Config-Perks]]
+- [[Config-Gems]]
+- [[Config-Structures]]
+- [[Config-Bosses]]
+- [[Config-Variants]]
+- [[Config-Loot]]
+- [[Config-Names]]
+- [[Config-Resourcepack]]

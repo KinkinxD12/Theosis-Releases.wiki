@@ -1,28 +1,9 @@
-![Theosis](https://res.cloudinary.com/dhgdy73up/image/upload/v1763705163/LOGO_gzhxwx.png)
+# Administrator hub
 
-# Theosis Wiki (v0.8.0)
+Open `/theosis hub` while in game. You need `theosis.command` plus `theosis.hub` or `theosis.admin`.
 
-**Theosis** is an **Apotheosis-inspired** RPG progression plugin for servers:  
-rarity loot, perks, sockets + gems, towers in 3 dimensions, bosses and mob variants — **no mods required**.
+The hub provides item-editing menus for applying/removing perks and selecting gems and their tiers. Hold the equipment you want to edit when using item operations. Available entries depend on loaded modules and registered content.
 
-✅ Spigot compatible  
-⭐ Paper recommended (better performance + fewer edge-cases)
+This is an administrator interface. Players use the [[Arcane Chisel and other workstations|Crafting-and-Stations]] for survival progression and its resource costs.
 
----
-
-## Pages
-- [[Installation]]
-- [[Commands]]
-- [[Configuration]]
-- [[Systems]]
-- [[FAQ]]
-
----
-
-## Quick summary
-- **Towers** generate in **Overworld / Nether / End**
-- **Variable loot** with **rarities**
-- **Perks** (balanced, configurable)
-- **Gems + Sockets** (builds + caps)
-- **Bosses** with scaling + effects + bossbar
-- **Mob variants** for a “living world”
+See [[Commands]] for the text alternatives and [[Perks]] / [[Gems]] for IDs and settings.

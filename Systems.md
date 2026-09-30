@@ -1,43 +1,22 @@
-# Systems
+# Systems and modules
 
-## Loot & Rarities
-Loot is driven by real rarity rules:
-- Rarity defines **weight**, **perk count**, **socket count**, and more.
-- Designed for progression without turning mobs into sponges.
+Modules can be enabled individually, but some systems depend on another **internal module**. This does not mean another plugin is required.
 
-## Perks
-Perks can apply to weapons, tools, armor, shields, and more.
-Balance is controlled through:
-- weights
-- max levels
-- category rules
-- caps / generation settings
+| System | Enable controls | What it does |
+| --- | --- | --- |
+| Perks | `config.yml: modules.perks` and `perks.yml: perks.enabled` | Item abilities and their runtime handlers. |
+| Gems | `modules.gems` and `gems.yml: gems.enabled` | Gems, sockets, upgrades, removal, and gem effects. |
+| Structures | `modules.structures` and `structures.yml: structures.enabled` | NBT structures, world generation, and their loot. |
+| Bosses | `modules.bosses` and `bosses.yml: bosses.enabled` | Random/structure encounters, behavior, scaling, rewards. |
+| Tiers | `modules.tiers` and `tiers.enabled` in `config.yml` | Player milestones and combat scaling. |
+| Variants | `modules.variants` and `variants.yml: variants.enabled` | Altered forms of selected creatures. |
+| Arcane Library | `modules.enchant_library` and `enchant_library.enabled` | Enchantment storage and withdrawal. |
+| Decomposition Table | `modules.arcane_decomposition_table` and `arcane_decomposition_table.enabled` | Gem recycling, dust, and extraction tomes. |
+| Arcane Chisel | `modules.chisel_arcane` and `chisel_arcane_settings.enabled`; Perks must load | Resonance, perk editing, and awakening. |
+| Arcane Lantern | `modules.arcane_lantern` and `bosses.yml: bosses.arcane_lantern.enabled` | Sanctuary against Theosis bosses and variants. |
+| Arcane Anvil | `arcane_anvil.enabled` in `config.yml` | Dedicated interface for enabled gem/library/tome operations. There is no bundled `modules.arcane_anvil` switch. |
+| Loot | Loaded when the Perks module loads | Loot profiles and listeners. See [[Loot-and-Rarities]] for the separate source controls. There is no bundled `modules.loot` switch. |
 
-## Sockets + Gems
-- Items may roll sockets.
-- Gems have tiers and can shape builds (damage/tank/mobility/utility).
-- PvE/PvP caps are configurable for server balance.
+Most module switches default to enabled. `gems.runtime.enabled` separately controls gem effects. Turning off a system does not erase its persistent item or world data.
 
-## Towers (3 dimensions)
-Towers generate in:
-- Overworld
-- Nether
-- End
-
-Each structure can have:
-- variable loot
-- gem drops
-- dimension/biome rules
-- performance limits
-
-## Bosses
-Bosses include:
-- scaling, bossbar, effects/sounds
-- dimension-based rarity caps
-- configurable spawn timers
-
-## Variants
-Normal mobs can spawn as variants:
-- unique behaviors
-- stronger kits
-- better rewards
+Read [[Configuration]] for exact file locations, [[Crafting-and-Stations]] for player interactions, and [[Configuration-Notes]] for settings whose current behavior differs from their apparent name.
